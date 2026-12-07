@@ -1,3 +1,11 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/LODproxy>
+
+==
+
 Linked Open Data proxy, example script, 
 
 This is a working example for proxying linked open data objects.
